@@ -1,4 +1,4 @@
 Welcome to the notes wiki!
 
 Unix:
-SED
+[SED](https://github.com/vatsavayav/notes/wiki/SED)
