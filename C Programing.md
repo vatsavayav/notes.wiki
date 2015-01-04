@@ -1,6 +1,3 @@
-[[_TOC_]]
-***
-
 ## Data types:  
 ### Basic types:   
 int - 4  
