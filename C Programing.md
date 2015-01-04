@@ -8,8 +8,8 @@ double - 8 double precision
 ### 2's complement:   
 negate decimal value of last bit and add it with decimal value of rest of bits.  
 ex:   
-111 = -(1*4)+(2+1)=-1   
-011=-(0*4)+(2+1)=3  
+> 111 = -(1*4)+(2+1)=-1   
+> 011=-(0*4)+(2+1)=3  
 So a 2's complement of n bits can be represented by -1*2power of n to 2power of n-1  
   
 ### 1's complement:   
