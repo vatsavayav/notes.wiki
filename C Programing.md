@@ -15,8 +15,8 @@ So a 2's complement of n bits can be represented by -1*2power of n to 2power of 
 ### 1's complement:   
 negate (decimal value - 1) of last bit and addi it with decimal value of rest of bits  
 ex:  
-111 = -(1*(4 -1))+ 2+1=0  
-011 = -(0*(4-1))+2+1=3  
+111  =   - (1 * (4 - 1)) + (2 + 1) = 0  
+011  =   - (0 * (4 - 1)) + (2 + 1) = 3  
 
   
 ## Qualifier  
